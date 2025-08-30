@@ -31,38 +31,48 @@ pneumoniadetection/
 ## ⚙️ How to Run
 
 ### 1. Clone the repository
-```bash
 git clone https://github.com/sahilurr/pneumoniadetection.git
 cd pneumoniadetection
+### 2. Install dependencies
 pip install -r requirements.txt
+
+### 3. Run Jupyter Notebook
 jupyter notebook
+Open Pneumonia detection using deeplearning.ipynb and execute cells.
+### 4. (Optional) Run Flask Web App
 cd Flask\ Application
 python app.py
+
+
+### 📊 Results
+
 | Dataset    | Accuracy | Loss |
 | ---------- | -------- | ---- |
 | Training   | \~84%    | 0.63 |
 | Validation | \~75%    | 0.63 |
 | Test       | \~69%    | 0.64 |
-🛠 Tech Stack
+
+
+
+### 🛠 Tech Stack
 Python
 TensorFlow/Keras – Model building & training
 OpenCV & Pillow – Image preprocessing
 Matplotlib & Seaborn – Visualization
 Flask – Model deployment
-📸 Sample Visualization
-Distribution of Pneumonia vs Normal cases
-Example X-ray images (after preprocessing)
-Accuracy & loss training curves
-Confusion matrix on test data
-(Add screenshots here for better presentation)
-🚀 Future Work
-Improve performance using ResNet50 or EfficientNet
-Hyperparameter tuning with Keras Tuner
-Deploy model on Streamlit or HuggingFace Spaces for live demo
-📌 Author
+
+### 📸 Sample Visualization
+<img width="1470" height="956" alt="Screenshot 2025-08-30 at 20 06 51" src="https://github.com/user-attachments/assets/51497fb8-98ea-4ad5-923a-017bb38b288c" />
+<img width="1470" height="956" alt="Screenshot 2025-08-30 at 20 07 06" src="https://github.com/user-attachments/assets/56359590-00b9-432d-871e-0516aa4cc38d" />
+
+
+Pneumonia vs Normal distribution
+
+### 🚀 Future Work
+Improve performance using ResNet50 or EfficientNet.
+Hyperparameter tuning with Keras Tuner.
+Deploy model on Streamlit or HuggingFace Spaces for live demo.
+
+### 📌 Author
 👨‍💻 Sahil Rehman
 GitHub: sahilurr
-LinkedIn: [Add your LinkedIn link here]
-
-
----
